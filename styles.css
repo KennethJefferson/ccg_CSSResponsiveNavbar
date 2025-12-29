@@ -1,0 +1,237 @@
+/* ===========================================
+   CSS Responsive Navigation Bar
+   Based on Coursera Java Fullstack Developer Course
+   =========================================== */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+/* ===========================================
+   Navigation Bar Styles
+   =========================================== */
+
+/* Unordered List - Navigation Container */
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+
+    /* Fixed Position - Stays at top while scrolling */
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    /* Ensure navbar stays on top of all content */
+    z-index: 1000;
+}
+
+/* List Items - Float left for horizontal layout */
+.navbar li {
+    float: left;
+}
+
+/* Anchor Tags - Navigation Links */
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+
+    /* Smooth transition for hover effects */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Active Link - Currently selected page */
+.navbar li a.active {
+    background-color: greenyellow;
+    color: black;
+}
+
+/* Hover Effect - When mouse hovers over links */
+.navbar li a:hover:not(.active) {
+    background-color: antiquewhite;
+    color: black;
+}
+
+/* ===========================================
+   Dropdown Menu Styles
+   =========================================== */
+
+/* Dropdown Container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Button (inherits from navbar li a) */
+.dropbtn {
+    cursor: pointer;
+}
+
+/* Dropdown Content - Hidden by default */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+
+    /* Box shadow for depth effect */
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+
+    /* Position below the dropdown button */
+    left: 0;
+    top: 100%;
+
+    /* Ensure dropdown appears above other content */
+    z-index: 1;
+}
+
+/* Dropdown Links */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+
+    /* Smooth transition for hover */
+    transition: background-color 0.3s ease;
+}
+
+/* Dropdown Links - Hover Effect */
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show Dropdown on Hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Change dropdown button style on hover */
+.dropdown:hover .dropbtn {
+    background-color: antiquewhite;
+    color: black;
+}
+
+/* ===========================================
+   Main Content Styles
+   =========================================== */
+
+/* Main Content Container */
+.content {
+    /* Add margin-top to account for fixed navbar height */
+    margin-top: 90px;
+    padding: 20px;
+}
+
+/* Content Sections */
+.section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 40px;
+    max-width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.section h2 {
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid greenyellow;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.section p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ===========================================
+   Footer Styles
+   =========================================== */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ===========================================
+   Responsive Design - Mobile Styles
+   =========================================== */
+
+@media screen and (max-width: 600px) {
+    /* Stack navigation items vertically on mobile */
+    .navbar li {
+        float: none;
+        width: 100%;
+    }
+
+    .navbar li a {
+        text-align: left;
+        padding: 14px 20px;
+    }
+
+    /* Adjust dropdown for mobile */
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
+        width: 100%;
+    }
+
+    .dropdown-content a {
+        padding-left: 40px;
+    }
+
+    /* Adjust content margin for taller mobile navbar */
+    .content {
+        margin-top: 200px;
+    }
+
+    .section {
+        margin: 10px;
+        padding: 20px;
+    }
+}
+
+/* ===========================================
+   Additional Utility Styles
+   =========================================== */
+
+/* Clearfix for floated elements */
+.navbar::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+.navbar li a:focus,
+.dropdown-content a:focus {
+    outline: 2px solid greenyellow;
+    outline-offset: -2px;
+}

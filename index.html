@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Responsive Navigation Bar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul class="navbar">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#news">News</a></li>
+
+            <!-- Dropdown Menu -->
+            <li class="dropdown">
+                <a href="#services" class="dropbtn">Services</a>
+                <div class="dropdown-content">
+                    <a href="#web-design">Web Design</a>
+                    <a href="#development">Development</a>
+                    <a href="#consulting">Consulting</a>
+                </div>
+            </li>
+
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="content">
+        <section class="section" id="home">
+            <h2>Welcome to Our Website</h2>
+            <p>This is a demonstration of a responsive CSS navigation bar with hover effects, active state styling, and dropdown menu functionality.</p>
+        </section>
+
+        <section class="section" id="news">
+            <h2>Latest News</h2>
+            <p>Stay updated with the latest news and announcements. Our navigation bar stays fixed at the top as you scroll through the content.</p>
+        </section>
+
+        <section class="section" id="services">
+            <h2>Our Services</h2>
+            <p>We offer a variety of services including web design, development, and consulting. Hover over the Services menu item to see the dropdown in action.</p>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us through our contact page. Notice how the navigation bar remains accessible no matter where you are on the page.</p>
+        </section>
+
+        <section class="section" id="about">
+            <h2>About Us</h2>
+            <p>Learn more about our company and team. The fixed navigation makes it easy to jump between sections at any time.</p>
+        </section>
+
+        <section class="section">
+            <h2>More Content</h2>
+            <p>This additional section demonstrates how the fixed navigation bar stays at the top while scrolling through longer pages.</p>
+        </section>
+
+        <section class="section">
+            <h2>Features Demonstrated</h2>
+            <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+                <li>Fixed position navigation bar</li>
+                <li>Horizontal menu layout using float</li>
+                <li>Active state styling (green background)</li>
+                <li>Hover effects on menu items</li>
+                <li>Dropdown menu on hover</li>
+                <li>Smooth visual transitions</li>
+                <li>Responsive design principles</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 CSS Navigation Bar Demo | Built with HTML & CSS</p>
+    </footer>
+</body>
+</html>
